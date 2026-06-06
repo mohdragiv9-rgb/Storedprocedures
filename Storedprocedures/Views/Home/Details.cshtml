@@ -1,0 +1,48 @@
+﻿@model Storedprocedures.Models.Students
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+<dl class="dl-horizontal">
+    <td>
+        @Html.DisplayNameFor(model => model.Id)
+    </td>
+    <dd>
+        @Html.DisplayFor(model => model.Id)
+    </dd>
+    <td>
+        @Html.DisplayNameFor(model => model.Name)
+    </td>
+    <dd>
+        @Html.DisplayFor(model => model.Name)
+    </dd>
+    <td>
+        @Html.DisplayNameFor(model => model.Age)
+    </td>
+    <dd>
+        @Html.DisplayFor(model => model.Age)
+    </dd>
+    <td>
+        @Html.DisplayNameFor(model => model.Gender)
+    </td>
+    <dd>
+        @Html.DisplayFor(model => model.Gender)
+    </dd>
+    <td>
+        @Html.DisplayNameFor(model => model.Standard)
+    </td>
+    <dd>
+        @Html.DisplayFor(model => model.Standard)
+    </dd>
+    <td>
+        @Html.DisplayNameFor(model => model.College)
+    </td>
+    <dd>
+        @Html.DisplayFor(model => model.College)
+    </dd>
+    <p>
+        @Html.ActionLink("Edit", "Edit", new {id=Model.Id})
+        @Html.ActionLink("back to list","Index")
+    </p>
+</dl>
